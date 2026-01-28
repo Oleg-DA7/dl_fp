@@ -1,0 +1,8 @@
+/cache_clip_petfinder/
+/data/
+/__pycache__/
+/data/
+*.npy
+*.pt
+*.pth
+*.json
